@@ -3,4 +3,8 @@ channels:
   - defaults
 dependencies:
   - python=3.12
-prefix: /opt/conda/envs/mlops
+  - pyarrow
+  - pandas
+  - jupyterlab
+  - ipykernel
+prefix: /home/habib/anaconda3/envs/mlops
